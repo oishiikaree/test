@@ -7,7 +7,7 @@ const server = http.createServer((req, res) => {
     setTimeout(() => {
       res.writeHead(200, {'Content-Type': 'text/plain; charset=utf-8'});
       res.end('HelloWorld');
-    }, 10000);
+    }, 20000);
   } else {
     // /test 以外へのアクセスは404 Not Foundを返します
     res.writeHead(404, {'Content-Type': 'text/plain; charset=utf-8'});
